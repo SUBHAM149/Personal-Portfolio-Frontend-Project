@@ -1,54 +1,50 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
 
-<head>
-    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="Subham Behera — Java Full Stack Developer and DevOps Engineer building scalable, secure and modern digital products."
+    />
 
-    <meta name="description"
-          content="Subham Behera — Java Full Stack Developer and DevOps Engineer building scalable, secure and modern digital products.">
-
-    <meta name="theme-color" content="#05070d">
+    <meta name="theme-color" content="#05070d" />
 
     <title>Subham Behera | Java Full Stack Developer & DevOps Engineer</title>
 
     <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
-        rel="stylesheet"
-    >
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
 
     <!-- Font Awesome -->
     <link
-        rel="stylesheet"
-        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
-    >
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
 
     <!-- Your CSS -->
-    <link rel="stylesheet" href="style.css">
-</head>
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-<body>
-
+  <body>
     <!-- =====================================================
          PAGE LOADER
     ====================================================== -->
 
     <div class="page-loader" id="pageLoader">
-        <div class="loader-logo">
-            <span>&lt;</span>Subham<span>/&gt;</span>
-        </div>
+      <div class="loader-logo"><span>&lt;</span>Subham<span>/&gt;</span></div>
 
-        <div class="loader-line">
-            <span></span>
-        </div>
+      <div class="loader-line">
+        <span></span>
+      </div>
     </div>
-
 
     <!-- =====================================================
          CURSOR
@@ -58,1449 +54,980 @@
     <div class="cursor-ring"></div>
     <div class="cursor-glow"></div>
 
-
     <!-- =====================================================
          BACKGROUND
     ====================================================== -->
 
     <div class="background">
+      <div class="grid-background"></div>
 
-        <div class="grid-background"></div>
+      <div class="gradient-orb orb-one"></div>
+      <div class="gradient-orb orb-two"></div>
+      <div class="gradient-orb orb-three"></div>
 
-        <div class="gradient-orb orb-one"></div>
-        <div class="gradient-orb orb-two"></div>
-        <div class="gradient-orb orb-three"></div>
-
-        <div class="particles" id="particles"></div>
-
+      <div class="particles" id="particles"></div>
     </div>
-
 
     <!-- =====================================================
          NAVBAR
     ====================================================== -->
 
     <header class="header" id="header">
+      <nav class="navbar container">
+        <a href="#home" class="logo">
+          <span>&lt;</span>Subham<span>/&gt;</span>
+        </a>
 
-        <nav class="navbar container">
+        <div class="nav-links" id="navLinks">
+          <a href="#home" class="active"> Home </a>
 
-            <a href="#home" class="logo">
-                <span>&lt;</span>Subham<span>/&gt;</span>
-            </a>
+          <a href="#about"> About </a>
 
+          <a href="#skills"> Skills </a>
 
-            <div class="nav-links" id="navLinks">
+          <a href="#experience"> Experience </a>
 
-                <a href="#home" class="active">
-                    Home
-                </a>
+          <a href="#projects"> Projects </a>
 
-                <a href="#about">
-                    About
-                </a>
+          <a href="#contact"> Contact </a>
+        </div>
 
-                <a href="#skills">
-                    Skills
-                </a>
+        <a href="#contact" class="nav-cta">
+          Let's Talk
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </a>
 
-                <a href="#experience">
-                    Experience
-                </a>
-
-                <a href="#projects">
-                    Projects
-                </a>
-
-                <a href="#contact">
-                    Contact
-                </a>
-
-            </div>
-
-
-            <a href="#contact" class="nav-cta">
-                Let's Talk
-                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-            </a>
-
-
-            <button
-                class="menu-btn"
-                id="menuBtn"
-                aria-label="Open navigation"
-            >
-                <i class="fa-solid fa-bars"></i>
-            </button>
-
-        </nav>
-
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </nav>
     </header>
-
 
     <!-- =====================================================
          MAIN
     ====================================================== -->
 
     <main>
-
-
-        <!-- =================================================
+      <!-- =================================================
              HERO
         ================================================== -->
 
-        <section id="home" class="hero">
+      <section id="home" class="hero">
+        <div class="container hero-grid">
+          <!-- HERO CONTENT -->
 
-            <div class="container hero-grid">
+          <div class="hero-content">
+            <div class="availability">
+              <span class="pulse"></span>
+              Available for opportunities
+            </div>
 
+            <p class="eyebrow">Backend Developer</p>
 
-                <!-- HERO CONTENT -->
+            <h1>
+              Building
+              <span class="gradient-text">scalable</span>
+              digital products.
+            </h1>
 
-                <div class="hero-content">
+            <div class="hero-role">
+              <span id="typingText"> DevOps Engineer </span>
 
-                    <div class="availability">
-                        <span class="pulse"></span>
-                        Available for opportunities
-                    </div>
+              <span class="role-divider">•</span>
 
+              <span>Java Full Stack Developer</span>
+            </div>
 
-                    <p class="eyebrow">
-                        Backend Developer
-                    </p>
+            <p class="hero-description">
+              I design and develop modern web applications using
+              <strong>Java, Spring Boot, React</strong> and scalable backend
+              architectures — then automate, deploy and manage them using modern
+              <strong>DevOps & cloud technologies.</strong>
+            </p>
 
+            <!-- BUTTONS -->
 
-                    <h1>
-                        Building
-                        <span class="gradient-text">scalable</span>
-                        digital products.
-                    </h1>
+            <div class="hero-buttons">
+              <a href="#projects" class="btn btn-primary">
+                View Projects
 
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
 
-                    <div class="hero-role">
+              <a
+                href="./SubhamResume.pdf"
+                class="btn btn-secondary"
+                download="Subham-Behera-CV.pdf"
+              >
+                Download Resume
+                <i class="fa-solid fa-download"></i>
+              </a>
+            </div>
 
-                        <span id="typingText">
-                            DevOps Engineer
-                        </span>
+            <!-- SOCIALS -->
 
-                        <span class="role-divider">•</span>
+            <div class="hero-socials">
+              <!-- LinkedIn -->
+              <a
+                href="https://www.linkedin.com/in/subham-behera07"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="LinkedIn"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
 
-                        <span>Java Full Stack Developer</span>
+              <!-- Instagram -->
+              <a
+                href="https://www.instagram.com/subham_v.2"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+              >
+                <i class="fa-brands fa-instagram"></i>
+              </a>
 
-                    </div>
+              <!-- Facebook -->
+              <a
+                href="https://www.facebook.com/subham.v.2"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+              >
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
 
+              <!-- X / Twitter -->
+              <a
+                href="https://x.com/_subx7"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="X"
+              >
+                <i class="fa-brands fa-x-twitter"></i>
+              </a>
 
-                    <p class="hero-description">
+              <!-- Email -->
+              <a
+                href="mailto:subhambehera04.03.2005@gmail.com"
+                aria-label="Email"
+              >
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+            </div>
+          </div>
 
-                        I design and develop modern web applications using
-                        <strong>Java, Spring Boot, React</strong> and scalable
-                        backend architectures — then automate, deploy and
-                        manage them using modern
-                        <strong>DevOps & cloud technologies.</strong>
-
-                    </p>
-
-
-                    <!-- BUTTONS -->
-
-                    <div class="hero-buttons">
-
-                        <a href="#projects" class="btn btn-primary">
-
-                            View Projects
-
-                            <i class="fa-solid fa-arrow-right"></i>
-
-                        </a>
-
-
-                        <a
-                            href="SubhamResume.pdf"
-                            class="btn btn-secondary"
-                            download
-                        >
-
-                            Download Resume
-
-                            <i class="fa-solid fa-download"></i>
-
-                        </a>
-
-                    </div>
-
-
-                    <!-- SOCIALS -->
-
-                   <div class="hero-socials">
-
-    <!-- LinkedIn -->
-    <a href="https://www.linkedin.com/in/subham-behera07"
-       target="_blank"
-       rel="noopener noreferrer"
-       aria-label="LinkedIn">
-        <i class="fa-brands fa-linkedin-in"></i>
-    </a>
-
-    <!-- Instagram -->
-    <a href="https://www.instagram.com/subham_v.2"
-       target="_blank"
-       rel="noopener noreferrer"
-       aria-label="Instagram">
-        <i class="fa-brands fa-instagram"></i>
-    </a>
-
-    <!-- Facebook -->
-    <a href="https://www.facebook.com/subham.v.2"
-       target="_blank"
-       rel="noopener noreferrer"
-       aria-label="Facebook">
-        <i class="fa-brands fa-facebook-f"></i>
-    </a>
-
-    <!-- X / Twitter -->
-    <a href="https://x.com/_subx7"
-       target="_blank"
-       rel="noopener noreferrer"
-       aria-label="X">
-        <i class="fa-brands fa-x-twitter"></i>
-    </a>
-
-    <!-- Email -->
-    <a href="mailto:subhambehera04.03.2005@gmail.com"
-       aria-label="Email">
-        <i class="fa-solid fa-envelope"></i>
-    </a>
-
-</div>
-
-                </div>
-
-
-                <!-- =================================================
+          <!-- =================================================
                      HERO VISUAL
                 ================================================== -->
 
-                <div class="hero-visual">
+          <div class="hero-visual">
+            <!-- Decorative rings -->
 
+            <div class="visual-ring ring-one"></div>
+            <div class="visual-ring ring-two"></div>
+            <div class="visual-ring ring-three"></div>
 
-                    <!-- Decorative rings -->
+            <!-- TERMINAL -->
 
-                    <div class="visual-ring ring-one"></div>
-                    <div class="visual-ring ring-two"></div>
-                    <div class="visual-ring ring-three"></div>
+            <div class="terminal">
+              <div class="terminal-header">
+                <div class="terminal-dots">
+                  <span class="red"></span>
+                  <span class="yellow"></span>
+                  <span class="green"></span>
+                </div>
 
+                <span class="terminal-title"> subham@devops:~ </span>
 
-                    <!-- TERMINAL -->
+                <span class="terminal-status"> ● online </span>
+              </div>
 
-                    <div class="terminal">
+              <div class="terminal-body">
+                <p>
+                  <span class="terminal-green"> subham@portfolio </span>
 
-                        <div class="terminal-header">
+                  <span class="terminal-symbol"> $ </span>
 
-                            <div class="terminal-dots">
+                  whoami
+                </p>
 
-                                <span class="red"></span>
-                                <span class="yellow"></span>
-                                <span class="green"></span>
+                <p class="terminal-output">Java Full Stack Developer</p>
 
-                            </div>
+                <p>
+                  <span class="terminal-green"> subham@portfolio </span>
 
-                            <span class="terminal-title">
-                                subham@devops:~
-                            </span>
+                  <span class="terminal-symbol"> $ </span>
 
-                            <span class="terminal-status">
-                                ● online
-                            </span>
+                  stack --show
+                </p>
 
-                        </div>
+                <div class="terminal-stack">
+                  <span>Java</span>
+                  <span>Spring Boot</span>
+                  <span>React</span>
+                  <span>REST API</span>
+                  <span>MySQL</span>
+                  <span>Docker</span>
+                  <span>Kubernetes</span>
+                  <span>Jenkins</span>
+                  <span>AWS</span>
+                </div>
 
+                <p>
+                  <span class="terminal-green"> subham@portfolio </span>
 
-                        <div class="terminal-body">
+                  <span class="terminal-symbol"> $ </span>
 
-                            <p>
-                                <span class="terminal-green">
-                                    subham@portfolio
-                                </span>
+                  deploy --production
+                </p>
 
-                                <span class="terminal-symbol">
-                                    $
-                                </span>
+                <p class="success">✓ Build successful</p>
 
-                                whoami
-                            </p>
+                <p class="success">✓ Docker image created</p>
 
-                            <p class="terminal-output">
-                                Java Full Stack Developer
-                            </p>
+                <p class="success">✓ CI/CD pipeline completed</p>
 
+                <p class="success">✓ Application deployed</p>
 
-                            <p>
-                                <span class="terminal-green">
-                                    subham@portfolio
-                                </span>
+                <span class="terminal-cursor"> ▋ </span>
+              </div>
+            </div>
 
-                                <span class="terminal-symbol">
-                                    $
-                                </span>
-
-                                stack --show
-                            </p>
-
-
-                            <div class="terminal-stack">
-
-                                <span>Java</span>
-                                <span>Spring Boot</span>
-                                <span>React</span>
-                                <span>REST API</span>
-                                <span>MySQL</span>
-                                <span>Docker</span>
-                                <span>Kubernetes</span>
-                                <span>Jenkins</span>
-                                <span>AWS</span>
-
-                            </div>
-
-
-                            <p>
-                                <span class="terminal-green">
-                                    subham@portfolio
-                                </span>
-
-                                <span class="terminal-symbol">
-                                    $
-                                </span>
-
-                                deploy --production
-                            </p>
-
-
-                            <p class="success">
-                                ✓ Build successful
-                            </p>
-
-                            <p class="success">
-                                ✓ Docker image created
-                            </p>
-
-                            <p class="success">
-                                ✓ CI/CD pipeline completed
-                            </p>
-
-                            <p class="success">
-                                ✓ Application deployed
-                            </p>
-
-
-                            <span class="terminal-cursor">
-                                ▋
-                            </span>
-
-                        </div>
-
-                    </div>
-
-
-                    <!-- =================================================
+            <!-- =================================================
                          PHOTO
                     ================================================== -->
 
-                    <div class="hero-photo">
+            <div class="hero-photo">
+              <div class="photo-glow"></div>
 
-                        <div class="photo-glow"></div>
+              <div class="photo-orbit orbit-one"></div>
 
-                        <div class="photo-orbit orbit-one"></div>
+              <div class="photo-orbit orbit-two"></div>
 
-                        <div class="photo-orbit orbit-two"></div>
+              <div class="photo-card">
+                <div class="photo-scan"></div>
 
+                <div class="photo-border"></div>
 
-                        <div class="photo-card">
+                <img
+                  src="MyPhoto.jpeg"
+                  alt="Subham Behera - Java Full Stack Developer"
+                />
 
-                            <div class="photo-scan"></div>
+                <div class="photo-status">
+                  <span></span>
 
-                            <div class="photo-border"></div>
+                  Available for opportunities
+                </div>
+              </div>
 
-                            <img
-                                src="MyPhoto.jpeg"
-                                alt="Subham Behera - Java Full Stack Developer"
-                            >
+              <!-- JAVA -->
 
-                            <div class="photo-status">
-
-                                <span></span>
-
-                                Available for opportunities
-
-                            </div>
-
-                        </div>
-
-
-                        <!-- JAVA -->
-
-                        <div class="tech-float java-float">
-
-                            <div class="tech-icon java-icon">
-                                <i class="fa-brands fa-java"></i>
-                            </div>
-
-                            <div>
-                                <strong>Java</strong>
-                                <small>Backend</small>
-                            </div>
-
-                        </div>
-
-
-                        <!-- SPRING -->
-
-                        <div class="tech-float spring-float">
-
-                            <div class="tech-icon spring-icon">
-                                <i class="fa-solid fa-leaf"></i>
-                            </div>
-
-                            <div>
-                                <strong>Spring Boot</strong>
-                                <small>REST API</small>
-                            </div>
-
-                        </div>
-
-
-                        <!-- DOCKER -->
-
-                        <div class="tech-float docker-float">
-
-                            <div class="tech-icon docker-icon">
-                                <i class="fa-brands fa-docker"></i>
-                            </div>
-
-                            <div>
-                                <strong>Docker</strong>
-                                <small>Containers</small>
-                            </div>
-
-                        </div>
-
-
-                        <!-- DEVOPS -->
-
-                        <div class="tech-float devops-float">
-
-                            <div class="tech-icon devops-icon">
-                                <i class="fa-solid fa-server"></i>
-                            </div>
-
-                            <div>
-                                <strong>DevOps</strong>
-                                <small>CI/CD</small>
-                            </div>
-
-                        </div>
-
-                    </div>
-
+              <div class="tech-float java-float">
+                <div class="tech-icon java-icon">
+                  <i class="fa-brands fa-java"></i>
                 </div>
 
+                <div>
+                  <strong>Java</strong>
+                  <small>Backend</small>
+                </div>
+              </div>
+
+              <!-- SPRING -->
+
+              <div class="tech-float spring-float">
+                <div class="tech-icon spring-icon">
+                  <i class="fa-solid fa-leaf"></i>
+                </div>
+
+                <div>
+                  <strong>Spring Boot</strong>
+                  <small>REST API</small>
+                </div>
+              </div>
+
+              <!-- DOCKER -->
+
+              <div class="tech-float docker-float">
+                <div class="tech-icon docker-icon">
+                  <i class="fa-brands fa-docker"></i>
+                </div>
+
+                <div>
+                  <strong>Docker</strong>
+                  <small>Containers</small>
+                </div>
+              </div>
+
+              <!-- DEVOPS -->
+
+              <div class="tech-float devops-float">
+                <div class="tech-icon devops-icon">
+                  <i class="fa-solid fa-server"></i>
+                </div>
+
+                <div>
+                  <strong>DevOps</strong>
+                  <small>CI/CD</small>
+                </div>
+              </div>
             </div>
+          </div>
+        </div>
+      </section>
 
-        </section>
-
-
-        <!-- =================================================
+      <!-- =================================================
              STATS
         ================================================== -->
 
-        <section class="stats-section">
+      <section class="stats-section">
+        <div class="container stats-grid">
+          <div class="stat-card reveal">
+            <strong> <span class="counter" data-target="1"> 0 </span>+ </strong>
 
-            <div class="container stats-grid">
+            <span>Years Experience</span>
+          </div>
 
-                <div class="stat-card reveal">
+          <div class="stat-card reveal">
+            <strong>
+              <span class="counter" data-target="15"> 0 </span>+
+            </strong>
 
-                    <strong>
-                        <span
-                            class="counter"
-                            data-target="1"
-                        >
-                            0
-                        </span>+
-                    </strong>
+            <span>Projects Built</span>
+          </div>
 
-                    <span>Years Experience</span>
+          <div class="stat-card reveal">
+            <strong>
+              <span class="counter" data-target="10"> 0 </span>+
+            </strong>
 
-                </div>
+            <span>Technologies</span>
+          </div>
 
+          <div class="stat-card reveal">
+            <strong>24/7</strong>
 
-                <div class="stat-card reveal">
+            <span>Learning Mindset</span>
+          </div>
+        </div>
+      </section>
 
-                    <strong>
-                        <span
-                            class="counter"
-                            data-target="15"
-                        >
-                            0
-                        </span>+
-                    </strong>
-
-                    <span>Projects Built</span>
-
-                </div>
-
-
-                <div class="stat-card reveal">
-
-                    <strong>
-                        <span
-                            class="counter"
-                            data-target="10"
-                        >
-                            0
-                        </span>+
-                    </strong>
-
-                    <span>Technologies</span>
-
-                </div>
-
-
-                <div class="stat-card reveal">
-
-                    <strong>24/7</strong>
-
-                    <span>Learning Mindset</span>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- =================================================
+      <!-- =================================================
              ABOUT
         ================================================== -->
 
-        <section id="about" class="section">
+      <section id="about" class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-label"> ABOUT ME </span>
 
-            <div class="container">
+            <h2>
+              From code to
+              <span class="gradient-text"> production. </span>
+            </h2>
 
-                <div class="section-heading reveal">
+            <p>
+              I enjoy working across the entire software development lifecycle —
+              from designing APIs and building backend services to creating
+              interfaces, containerizing applications and automating
+              deployments.
+            </p>
+          </div>
 
-                    <span class="section-label">
-                        ABOUT ME
-                    </span>
+          <div class="about-grid">
+            <article class="about-card reveal">
+              <div class="card-icon">
+                <i class="fa-brands fa-java"></i>
+              </div>
 
-                    <h2>
-                        From code to
-                        <span class="gradient-text">
-                            production.
-                        </span>
-                    </h2>
+              <h3>Backend Engineering</h3>
 
-                    <p>
-                        I enjoy working across the entire software
-                        development lifecycle — from designing APIs and
-                        building backend services to creating interfaces,
-                        containerizing applications and automating
-                        deployments.
-                    </p>
+              <p>
+                Building reliable and maintainable backend applications using
+                Java, Spring Boot, REST APIs, JPA and SQL.
+              </p>
 
-                </div>
+              <div class="card-line"></div>
+            </article>
 
+            <article class="about-card reveal">
+              <div class="card-icon">
+                <i class="fa-solid fa-code"></i>
+              </div>
 
-                <div class="about-grid">
+              <h3>Full Stack Development</h3>
 
+              <p>
+                Connecting powerful backend systems with responsive and modern
+                frontend experiences.
+              </p>
 
-                    <article class="about-card reveal">
+              <div class="card-line"></div>
+            </article>
 
-                        <div class="card-icon">
-                            <i class="fa-brands fa-java"></i>
-                        </div>
+            <article class="about-card reveal">
+              <div class="card-icon">
+                <i class="fa-solid fa-cloud"></i>
+              </div>
 
-                        <h3>
-                            Backend Engineering
-                        </h3>
+              <h3>DevOps & Cloud</h3>
 
-                        <p>
-                            Building reliable and maintainable backend
-                            applications using Java, Spring Boot,
-                            REST APIs, JPA and SQL.
-                        </p>
+              <p>
+                Automating builds, testing and deployments using Git, Jenkins,
+                Docker, Kubernetes and cloud platforms.
+              </p>
 
-                        <div class="card-line"></div>
+              <div class="card-line"></div>
+            </article>
+          </div>
+        </div>
+      </section>
 
-                    </article>
-
-
-                    <article class="about-card reveal">
-
-                        <div class="card-icon">
-                            <i class="fa-solid fa-code"></i>
-                        </div>
-
-                        <h3>
-                            Full Stack Development
-                        </h3>
-
-                        <p>
-                            Connecting powerful backend systems with
-                            responsive and modern frontend experiences.
-                        </p>
-
-                        <div class="card-line"></div>
-
-                    </article>
-
-
-                    <article class="about-card reveal">
-
-                        <div class="card-icon">
-                            <i class="fa-solid fa-cloud"></i>
-                        </div>
-
-                        <h3>
-                            DevOps & Cloud
-                        </h3>
-
-                        <p>
-                            Automating builds, testing and deployments
-                            using Git, Jenkins, Docker, Kubernetes
-                            and cloud platforms.
-                        </p>
-
-                        <div class="card-line"></div>
-
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- =================================================
+      <!-- =================================================
              SKILLS
         ================================================== -->
 
-        <section id="skills" class="section skills-section">
+      <section id="skills" class="section skills-section">
+        <div class="container">
+          <div class="section-heading center reveal">
+            <span class="section-label"> TECH STACK </span>
 
-            <div class="container">
+            <h2>
+              Technologies I
+              <span class="gradient-text"> work with. </span>
+            </h2>
 
-                <div class="section-heading center reveal">
+            <p>
+              A modern stack for building, shipping and scaling applications.
+            </p>
+          </div>
 
-                    <span class="section-label">
-                        TECH STACK
-                    </span>
+          <div class="skills-wrapper">
+            <!-- BACKEND -->
 
-                    <h2>
-                        Technologies I
-                        <span class="gradient-text">
-                            work with.
-                        </span>
-                    </h2>
+            <div class="skill-category reveal">
+              <div class="category-title">
+                <i class="fa-solid fa-server"></i>
 
-                    <p>
-                        A modern stack for building, shipping and
-                        scaling applications.
-                    </p>
+                <span>Backend</span>
+              </div>
 
+              <div class="skill-list">
+                <div class="skill-item">
+                  <i class="fa-brands fa-java"></i>
+                  <span>Java</span>
                 </div>
 
-
-                <div class="skills-wrapper">
-
-
-                    <!-- BACKEND -->
-
-                    <div class="skill-category reveal">
-
-                        <div class="category-title">
-
-                            <i class="fa-solid fa-server"></i>
-
-                            <span>Backend</span>
-
-                        </div>
-
-
-                        <div class="skill-list">
-
-                            <div class="skill-item">
-                                <i class="fa-brands fa-java"></i>
-                                <span>Java</span>
-                            </div>
-
-                            <div class="skill-item">
-                                <i class="fa-solid fa-leaf"></i>
-                                <span>Spring Boot</span>
-                            </div>
-
-                            <div class="skill-item">
-                                <i class="fa-solid fa-plug"></i>
-                                <span>REST APIs</span>
-                            </div>
-
-                            <div class="skill-item">
-                                <i class="fa-solid fa-database"></i>
-                                <span>JPA / Hibernate</span>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-
-                    <!-- FRONTEND -->
-
-                    <div class="skill-category reveal">
-
-                        <div class="category-title">
-
-                            <i class="fa-solid fa-display"></i>
-
-                            <span>Frontend</span>
-
-                        </div>
-
-
-                        <div class="skill-list">
-
-                            <div class="skill-item">
-                                <i class="fa-brands fa-html5"></i>
-                                <span>HTML5</span>
-                            </div>
-
-                            <div class="skill-item">
-                                <i class="fa-brands fa-css3-alt"></i>
-                                <span>CSS3</span>
-                            </div>
-
-                            <div class="skill-item">
-                                <i class="fa-brands fa-js"></i>
-                                <span>JavaScript</span>
-                            </div>
-
-                            <div class="skill-item">
-                                <i class="fa-brands fa-react"></i>
-                                <span>React</span>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-
-                    <!-- DATABASE -->
-
-                    <div class="skill-category reveal">
-
-                        <div class="category-title">
-
-                            <i class="fa-solid fa-database"></i>
-
-                            <span>Database</span>
-
-                        </div>
-
-
-                        <div class="skill-list">
-
-                            <div class="skill-item">
-                                <i class="fa-solid fa-database"></i>
-                                <span>MySQL</span>
-                            </div>
-
-                            <div class="skill-item">
-                                <i class="fa-solid fa-database"></i>
-                                <span>PostgreSQL</span>
-                            </div>
-
-                            <div class="skill-item">
-                                <i class="fa-solid fa-server"></i>
-                                <span>MongoDB</span>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-
-                    <!-- DEVOPS -->
-
-                    <div class="skill-category reveal">
-
-                        <div class="category-title">
-
-                            <i class="fa-solid fa-infinity"></i>
-
-                            <span>DevOps & Cloud</span>
-
-                        </div>
-
-
-                        <div class="skill-list">
-
-                            <div class="skill-item">
-                                <i class="fa-brands fa-docker"></i>
-                                <span>Docker</span>
-                            </div>
-
-                            <div class="skill-item">
-                                <i class="fa-solid fa-dharmachakra"></i>
-                                <span>Kubernetes</span>
-                            </div>
-
-                            <div class="skill-item">
-                                <i class="fa-brands fa-jenkins"></i>
-                                <span>Jenkins</span>
-                            </div>
-
-                            <div class="skill-item">
-                                <i class="fa-brands fa-aws"></i>
-                                <span>AWS</span>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-
-                    <!-- TOOLS -->
-
-                    <div class="skill-category reveal">
-
-                        <div class="category-title">
-
-                            <i class="fa-solid fa-toolbox"></i>
-
-                            <span>Tools</span>
-
-                        </div>
-
-
-                        <div class="skill-list">
-
-                            <div class="skill-item">
-                                <i class="fa-brands fa-git-alt"></i>
-                                <span>Git</span>
-                            </div>
-
-                            <div class="skill-item">
-                                <i class="fa-brands fa-github"></i>
-                                <span>GitHub</span>
-                            </div>
-
-                            <div class="skill-item">
-                                <i class="fa-solid fa-terminal"></i>
-                                <span>Linux</span>
-                            </div>
-
-                            <div class="skill-item">
-                                <i class="fa-solid fa-code"></i>
-                                <span>VS Code</span>
-                            </div>
-
-                        </div>
-
-                    </div>
-
+                <div class="skill-item">
+                  <i class="fa-solid fa-leaf"></i>
+                  <span>Spring Boot</span>
                 </div>
 
+                <div class="skill-item">
+                  <i class="fa-solid fa-plug"></i>
+                  <span>REST APIs</span>
+                </div>
+
+                <div class="skill-item">
+                  <i class="fa-solid fa-database"></i>
+                  <span>JPA / Hibernate</span>
+                </div>
+              </div>
             </div>
 
-        </section>
+            <!-- FRONTEND -->
 
+            <div class="skill-category reveal">
+              <div class="category-title">
+                <i class="fa-solid fa-display"></i>
 
-        <!-- =================================================
+                <span>Frontend</span>
+              </div>
+
+              <div class="skill-list">
+                <div class="skill-item">
+                  <i class="fa-brands fa-html5"></i>
+                  <span>HTML5</span>
+                </div>
+
+                <div class="skill-item">
+                  <i class="fa-brands fa-css3-alt"></i>
+                  <span>CSS3</span>
+                </div>
+
+                <div class="skill-item">
+                  <i class="fa-brands fa-js"></i>
+                  <span>JavaScript</span>
+                </div>
+
+                <div class="skill-item">
+                  <i class="fa-brands fa-react"></i>
+                  <span>React</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- DATABASE -->
+
+            <div class="skill-category reveal">
+              <div class="category-title">
+                <i class="fa-solid fa-database"></i>
+
+                <span>Database</span>
+              </div>
+
+              <div class="skill-list">
+                <div class="skill-item">
+                  <i class="fa-solid fa-database"></i>
+                  <span>MySQL</span>
+                </div>
+
+                <div class="skill-item">
+                  <i class="fa-solid fa-database"></i>
+                  <span>PostgreSQL</span>
+                </div>
+
+                <div class="skill-item">
+                  <i class="fa-solid fa-server"></i>
+                  <span>MongoDB</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- DEVOPS -->
+
+            <div class="skill-category reveal">
+              <div class="category-title">
+                <i class="fa-solid fa-infinity"></i>
+
+                <span>DevOps & Cloud</span>
+              </div>
+
+              <div class="skill-list">
+                <div class="skill-item">
+                  <i class="fa-brands fa-docker"></i>
+                  <span>Docker</span>
+                </div>
+
+                <div class="skill-item">
+                  <i class="fa-solid fa-dharmachakra"></i>
+                  <span>Kubernetes</span>
+                </div>
+
+                <div class="skill-item">
+                  <i class="fa-brands fa-jenkins"></i>
+                  <span>Jenkins</span>
+                </div>
+
+                <div class="skill-item">
+                  <i class="fa-brands fa-aws"></i>
+                  <span>AWS</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- TOOLS -->
+
+            <div class="skill-category reveal">
+              <div class="category-title">
+                <i class="fa-solid fa-toolbox"></i>
+
+                <span>Tools</span>
+              </div>
+
+              <div class="skill-list">
+                <div class="skill-item">
+                  <i class="fa-brands fa-git-alt"></i>
+                  <span>Git</span>
+                </div>
+
+                <div class="skill-item">
+                  <i class="fa-brands fa-github"></i>
+                  <span>GitHub</span>
+                </div>
+
+                <div class="skill-item">
+                  <i class="fa-solid fa-terminal"></i>
+                  <span>Linux</span>
+                </div>
+
+                <div class="skill-item">
+                  <i class="fa-solid fa-code"></i>
+                  <span>VS Code</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================
              EXPERIENCE
         ================================================== -->
 
-        <section id="experience" class="section">
+      <section id="experience" class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <span class="section-label"> JOURNEY </span>
 
-            <div class="container">
+            <h2>
+              My development
+              <span class="gradient-text"> journey. </span>
+            </h2>
+          </div>
 
-                <div class="section-heading reveal">
+          <div class="timeline">
+            <div class="timeline-item reveal">
+              <div class="timeline-dot"></div>
 
-                    <span class="section-label">
-                        JOURNEY
-                    </span>
+              <div class="timeline-card">
+                <div class="timeline-top">
+                  <span class="timeline-date"> 2026 — Present </span>
 
-                    <h2>
-                        My development
-                        <span class="gradient-text">
-                            journey.
-                        </span>
-                    </h2>
-
+                  <span class="timeline-status"> Current Focus </span>
                 </div>
 
+                <h3>Java Full Stack Developer</h3>
 
-                <div class="timeline">
+                <p>
+                  Building full-stack applications with Java, Spring Boot, REST
+                  APIs, databases and modern frontend technologies.
+                </p>
 
-
-                    <div class="timeline-item reveal">
-
-                        <div class="timeline-dot"></div>
-
-                        <div class="timeline-card">
-
-                            <div class="timeline-top">
-
-                                <span class="timeline-date">
-                                    2026 — Present
-                                </span>
-
-                                <span class="timeline-status">
-                                    Current Focus
-                                </span>
-
-                            </div>
-
-                            <h3>
-                                Java Full Stack Developer
-                            </h3>
-
-                            <p>
-                                Building full-stack applications with
-                                Java, Spring Boot, REST APIs, databases
-                                and modern frontend technologies.
-                            </p>
-
-                            <div class="timeline-tags">
-
-                                <span>Java</span>
-                                <span>Spring Boot</span>
-                                <span>React</span>
-                                <span>SQL</span>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
-
-                    <div class="timeline-item reveal">
-
-                        <div class="timeline-dot"></div>
-
-                        <div class="timeline-card">
-
-                            <div class="timeline-top">
-
-                                <span class="timeline-date">
-                                    DevOps
-                                </span>
-
-                                <span class="timeline-status">
-                                    Continuous Learning
-                                </span>
-
-                            </div>
-
-                            <h3>
-                                DevOps & Cloud Engineering
-                            </h3>
-
-                            <p>
-                                Working with CI/CD pipelines,
-                                containerization, cloud infrastructure
-                                and deployment automation.
-                            </p>
-
-                            <div class="timeline-tags">
-
-                                <span>Docker</span>
-                                <span>Kubernetes</span>
-                                <span>Jenkins</span>
-                                <span>AWS</span>
-                                <span>Linux</span>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
+                <div class="timeline-tags">
+                  <span>Java</span>
+                  <span>Spring Boot</span>
+                  <span>React</span>
+                  <span>SQL</span>
                 </div>
-
+              </div>
             </div>
 
-        </section>
+            <div class="timeline-item reveal">
+              <div class="timeline-dot"></div>
 
+              <div class="timeline-card">
+                <div class="timeline-top">
+                  <span class="timeline-date"> DevOps </span>
 
-        <!-- =================================================
+                  <span class="timeline-status"> Continuous Learning </span>
+                </div>
+
+                <h3>DevOps & Cloud Engineering</h3>
+
+                <p>
+                  Working with CI/CD pipelines, containerization, cloud
+                  infrastructure and deployment automation.
+                </p>
+
+                <div class="timeline-tags">
+                  <span>Docker</span>
+                  <span>Kubernetes</span>
+                  <span>Jenkins</span>
+                  <span>AWS</span>
+                  <span>Linux</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================
              PROJECTS
         ================================================== -->
 
-        <section id="projects" class="section projects-section">
+      <section id="projects" class="section projects-section">
+        <div class="container">
+          <div class="section-heading center reveal">
+            <span class="section-label"> FEATURED WORK </span>
 
-            <div class="container">
+            <h2>
+              Things I've
+              <span class="gradient-text"> built. </span>
+            </h2>
 
-                <div class="section-heading center reveal">
+            <p>
+              Projects focused on real-world architecture, user experience and
+              scalable engineering.
+            </p>
+          </div>
 
-                    <span class="section-label">
-                        FEATURED WORK
-                    </span>
+          <div class="project-grid">
+            <!-- PROJECT 01 -->
 
-                    <h2>
-                        Things I've
-                        <span class="gradient-text">
-                            built.
-                        </span>
-                    </h2>
+            <article class="project-card reveal">
+              <div class="project-image">
+                <img
+                  src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=85"
+                  alt="Full stack application"
+                />
 
-                    <p>
-                        Projects focused on real-world architecture,
-                        user experience and scalable engineering.
-                    </p>
+                <div class="project-number">01</div>
 
+                <div class="project-link">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
                 </div>
+              </div>
 
+              <div class="project-content">
+                <span class="project-type"> FULL STACK APPLICATION </span>
 
-                <div class="project-grid">
+                <h3>Enterprise Management System</h3>
 
+                <p>
+                  Full-stack business application with authentication,
+                  role-based access, REST APIs and database integration.
+                </p>
 
-                    <!-- PROJECT 01 -->
-
-                    <article class="project-card reveal">
-
-                        <div class="project-image">
-
-                            <img
-                                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=85"
-                                alt="Full stack application"
-                            >
-
-                            <div class="project-number">
-                                01
-                            </div>
-
-                            <div class="project-link">
-                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                            </div>
-
-                        </div>
-
-
-                        <div class="project-content">
-
-                            <span class="project-type">
-                                FULL STACK APPLICATION
-                            </span>
-
-                            <h3>
-                                Enterprise Management System
-                            </h3>
-
-                            <p>
-                                Full-stack business application with
-                                authentication, role-based access,
-                                REST APIs and database integration.
-                            </p>
-
-                            <div class="project-tags">
-
-                                <span>Java</span>
-                                <span>Spring Boot</span>
-                                <span>React</span>
-                                <span>MySQL</span>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- PROJECT 02 -->
-
-                    <article class="project-card reveal">
-
-                        <div class="project-image">
-
-                            <img
-                                src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=85"
-                                alt="DevOps dashboard"
-                            >
-
-                            <div class="project-number">
-                                02
-                            </div>
-
-                            <div class="project-link">
-                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                            </div>
-
-                        </div>
-
-
-                        <div class="project-content">
-
-                            <span class="project-type">
-                                DEVOPS PROJECT
-                            </span>
-
-                            <h3>
-                                CI/CD Deployment Pipeline
-                            </h3>
-
-                            <p>
-                                Automated build, test, containerization
-                                and deployment workflow for a Java
-                                Spring Boot application.
-                            </p>
-
-                            <div class="project-tags">
-
-                                <span>Jenkins</span>
-                                <span>Docker</span>
-                                <span>AWS</span>
-                                <span>Linux</span>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-
-
-                    <!-- PROJECT 03 -->
-
-                    <article class="project-card reveal">
-
-                        <div class="project-image">
-
-                            <img
-                                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85"
-                                alt="Restaurant application"
-                            >
-
-                            <div class="project-number">
-                                03
-                            </div>
-
-                            <div class="project-link">
-                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                            </div>
-
-                        </div>
-
-
-                        <div class="project-content">
-
-                            <span class="project-type">
-                                WEB APPLICATION
-                            </span>
-
-                            <h3>
-                                Smart Restaurant Platform
-                            </h3>
-
-                            <p>
-                                Responsive restaurant platform with
-                                modern UI, backend APIs, menu management
-                                and customer-focused experiences.
-                            </p>
-
-                            <div class="project-tags">
-
-                                <span>Java</span>
-                                <span>REST API</span>
-                                <span>JavaScript</span>
-                                <span>SQL</span>
-
-                            </div>
-
-                        </div>
-
-                    </article>
-
+                <div class="project-tags">
+                  <span>Java</span>
+                  <span>Spring Boot</span>
+                  <span>React</span>
+                  <span>MySQL</span>
                 </div>
+              </div>
+            </article>
 
-            </div>
+            <!-- PROJECT 02 -->
 
-        </section>
+            <article class="project-card reveal">
+              <div class="project-image">
+                <img
+                  src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=85"
+                  alt="DevOps dashboard"
+                />
 
+                <div class="project-number">02</div>
 
-        <!-- =================================================
+                <div class="project-link">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+              </div>
+
+              <div class="project-content">
+                <span class="project-type"> DEVOPS PROJECT </span>
+
+                <h3>CI/CD Deployment Pipeline</h3>
+
+                <p>
+                  Automated build, test, containerization and deployment
+                  workflow for a Java Spring Boot application.
+                </p>
+
+                <div class="project-tags">
+                  <span>Jenkins</span>
+                  <span>Docker</span>
+                  <span>AWS</span>
+                  <span>Linux</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- PROJECT 03 -->
+
+            <article class="project-card reveal">
+              <div class="project-image">
+                <img
+                  src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1200&q=85"
+                  alt="Restaurant application"
+                />
+
+                <div class="project-number">03</div>
+
+                <div class="project-link">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </div>
+              </div>
+
+              <div class="project-content">
+                <span class="project-type"> WEB APPLICATION </span>
+
+                <h3>Smart Restaurant Platform</h3>
+
+                <p>
+                  Responsive restaurant platform with modern UI, backend APIs,
+                  menu management and customer-focused experiences.
+                </p>
+
+                <div class="project-tags">
+                  <span>Java</span>
+                  <span>REST API</span>
+                  <span>JavaScript</span>
+                  <span>SQL</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================
              CTA
         ================================================== -->
 
-        <section class="cta-section">
+      <section class="cta-section">
+        <div class="container">
+          <div class="cta-box reveal">
+            <div>
+              <span class="section-label"> HAVE A PROJECT? </span>
 
-            <div class="container">
+              <h2>
+                Let's build something
+                <span class="gradient-text"> exceptional. </span>
+              </h2>
 
-                <div class="cta-box reveal">
-
-                    <div>
-
-                        <span class="section-label">
-                            HAVE A PROJECT?
-                        </span>
-
-                        <h2>
-                            Let's build something
-                            <span class="gradient-text">
-                                exceptional.
-                            </span>
-                        </h2>
-
-                        <p>
-                            I'm always interested in building meaningful
-                            products and solving interesting engineering
-                            problems.
-                        </p>
-
-                    </div>
-
-
-                    <a href="#contact" class="btn btn-primary">
-
-                        Start a Conversation
-
-                        <i class="fa-solid fa-arrow-right"></i>
-
-                    </a>
-
-                </div>
-
+              <p>
+                I'm always interested in building meaningful products and
+                solving interesting engineering problems.
+              </p>
             </div>
 
-        </section>
+            <a href="#contact" class="btn btn-primary">
+              Start a Conversation
 
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </section>
 
-        <!-- =================================================
+      <!-- =================================================
              CONTACT
         ================================================== -->
 
-        <section id="contact" class="section contact-section">
+      <section id="contact" class="section contact-section">
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-info reveal">
+              <span class="section-label"> CONTACT </span>
 
-            <div class="container">
+              <h2>
+                Let's talk about
+                <span class="gradient-text"> your idea. </span>
+              </h2>
 
-                <div class="contact-grid">
+              <p>
+                Whether you have a project, opportunity, collaboration idea or
+                simply want to connect, my inbox is open.
+              </p>
 
+              <a
+                href="mailto:subhambehera04.03.2005@gmail.com"
+                class="email-link"
+              >
+                <i class="fa-solid fa-envelope"></i>
 
-                    <div class="contact-info reveal">
+                subhambehera04.03.2005@gmail.com
+              </a>
 
-                        <span class="section-label">
-                            CONTACT
-                        </span>
+              <div class="contact-socials">
+                <a href="#">
+                  <i class="fa-brands fa-github"></i>
+                </a>
 
-                        <h2>
-                            Let's talk about
-                            <span class="gradient-text">
-                                your idea.
-                            </span>
-                        </h2>
+                <a href="#">
+                  <i class="fa-brands fa-linkedin-in"></i>
+                </a>
 
-                        <p>
-                            Whether you have a project, opportunity,
-                            collaboration idea or simply want to connect,
-                            my inbox is open.
-                        </p>
-
-
-                        <a
-                            href="mailto:subhambehera04.03.2005@gmail.com"
-                            class="email-link"
-                        >
-
-                            <i class="fa-solid fa-envelope"></i>
-
-                            subhambehera04.03.2005@gmail.com
-
-                        </a>
-
-
-                        <div class="contact-socials">
-
-                            <a href="#">
-                                <i class="fa-brands fa-github"></i>
-                            </a>
-
-                            <a href="#">
-                                <i class="fa-brands fa-linkedin-in"></i>
-                            </a>
-
-                            <a href="#">
-                                <i class="fa-brands fa-x-twitter"></i>
-                            </a>
-
-                        </div>
-
-                    </div>
-
-
-                    <form
-                        class="contact-form reveal"
-                        id="contactForm"
-                    >
-
-                        <div class="form-row">
-
-
-                            <div class="input-group">
-
-                                <input
-                                    type="text"
-                                    id="name"
-                                    placeholder=" "
-                                    required
-                                >
-
-                                <label for="name">
-                                    Your Name
-                                </label>
-
-                            </div>
-
-
-                            <div class="input-group">
-
-                                <input
-                                    type="email"
-                                    id="email"
-                                    placeholder=" "
-                                    required
-                                >
-
-                                <label for="email">
-                                    Email Address
-                                </label>
-
-                            </div>
-
-                        </div>
-
-
-                        <div class="input-group">
-
-                            <input
-                                type="text"
-                                id="subject"
-                                placeholder=" "
-                                required
-                            >
-
-                            <label for="subject">
-                                Subject
-                            </label>
-
-                        </div>
-
-
-                        <div class="input-group">
-
-                            <textarea
-                                id="message"
-                                placeholder=" "
-                                required
-                            ></textarea>
-
-                            <label for="message">
-                                Tell me about your project
-                            </label>
-
-                        </div>
-
-
-                        <button
-                            type="submit"
-                            class="btn btn-primary submit-btn"
-                        >
-
-                            Send Message
-
-                            <i class="fa-solid fa-paper-plane"></i>
-
-                        </button>
-
-
-                        <p
-                            class="form-message"
-                            id="formMessage"
-                        ></p>
-
-                    </form>
-
-                </div>
-
+                <a href="#">
+                  <i class="fa-brands fa-x-twitter"></i>
+                </a>
+              </div>
             </div>
 
-        </section>
+            <form class="contact-form reveal" id="contactForm">
+              <div class="form-row">
+                <div class="input-group">
+                  <input type="text" id="name" placeholder=" " required />
 
+                  <label for="name"> Your Name </label>
+                </div>
+
+                <div class="input-group">
+                  <input type="email" id="email" placeholder=" " required />
+
+                  <label for="email"> Email Address </label>
+                </div>
+              </div>
+
+              <div class="input-group">
+                <input type="text" id="subject" placeholder=" " required />
+
+                <label for="subject"> Subject </label>
+              </div>
+
+              <div class="input-group">
+                <textarea id="message" placeholder=" " required></textarea>
+
+                <label for="message"> Tell me about your project </label>
+              </div>
+
+              <button type="submit" class="btn btn-primary submit-btn">
+                Send Message
+
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+
+              <p class="form-message" id="formMessage"></p>
+            </form>
+          </div>
+        </div>
+      </section>
     </main>
-
 
     <!-- =====================================================
          FOOTER
     ====================================================== -->
 
     <footer>
+      <div class="container footer-inner">
+        <a href="#home" class="logo">
+          <span>&lt;</span>Subham<span>/&gt;</span>
+        </a>
 
-        <div class="container footer-inner">
+        <p>
+          Java Full Stack Developer
+          <span>•</span>
+          DevOps Engineer
+        </p>
 
-            <a href="#home" class="logo">
-                <span>&lt;</span>Subham<span>/&gt;</span>
-            </a>
+        <div class="footer-socials">
+          <a href="https://github.com/SUBHAM149">
+            <i class="fa-brands fa-github"></i>
+          </a>
 
-            <p>
-                Java Full Stack Developer
-                <span>•</span>
-                DevOps Engineer
-            </p>
+          <a href="https://www.linkedin.com/in/subham-behera07/">
+            <i class="fa-brands fa-linkedin-in"></i>
+          </a>
 
- 
-            <div class="footer-socials">
-
-                <a href="https://github.com/SUBHAM149">
-                    <i class="fa-brands fa-github"></i>
-                </a>
-
-                <a href="https://www.linkedin.com/in/subham-behera07/">
-                    <i class="fa-brands fa-linkedin-in"></i>
-                </a>
-
-                <a href="https://x.com/_subx7"
-       target="_blank"
-       rel="noopener noreferrer"
-       aria-label="X">
-        <i class="fa-brands fa-x-twitter"></i>
-    </a>
-
-            </div>
-
+          <a
+            href="https://x.com/_subx7"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="X"
+          >
+            <i class="fa-brands fa-x-twitter"></i>
+          </a>
         </div>
+      </div>
 
-
-        <div class="container copyright">
-
-            © 2026 Subham Behera.
-            Built with code & caffeine.
-
-        </div>
-
+      <div class="container copyright">
+        © 2026 Subham Behera. Built with code & caffeine.
+      </div>
     </footer>
-
 
     <!-- =====================================================
          BACK TO TOP
     ====================================================== -->
 
-    <button
-        id="backToTop"
-        aria-label="Back to top"
-    >
-
-        <i class="fa-solid fa-arrow-up"></i>
-
+    <button id="backToTop" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up"></i>
     </button>
-
 
     <!-- Your JavaScript -->
     <script src="script.js"></script>
-
-</body>
-
+  </body>
 </html>
